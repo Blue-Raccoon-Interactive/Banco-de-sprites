@@ -16,16 +16,16 @@ A pasta [arquivo/itens](arquivo/itens/) preserva as cinco cópias da antiga past
 
 ## Como usar as animações
 
-Guanxim e Nitro têm uma imagem completa na raiz de cada item. As subpastas numeradas seguem a ordem original das animações. Cada uma contém uma folha horizontal com o sufixo `_spritesheet.png`. Leia os quadros de 32 × 32 px da esquerda para a direita.
+Guanxim e Nitro têm uma imagem completa na raiz de cada item. Ao lado dela, as folhas horizontais seguem a ordem original das animações. O número vem depois do nome do item. Leia os quadros de 32 × 32 px da esquerda para a direita.
 
-Por exemplo, [a ignição do nitro](sprites/itens/nitro/04_fogo_ignicao/) tem dez quadros. Para repetir o fogo depois da ignição, use [fogo em loop](sprites/itens/nitro/05_fogo_loop/).
+Por exemplo, [a ignição do nitro](sprites/itens/nitro/nitro_04_fogo_ignicao_spritesheet.png) tem dez quadros. Para repetir o fogo depois da ignição, use [fogo em loop](sprites/itens/nitro/nitro_05_fogo_loop_spritesheet.png).
 
 ## Convenções
 
 - Use letras minúsculas sem acentos e separe palavras com `_`.
-- Use três dígitos para variantes de cenário e preserve o índice original, como em `placa_000.png`.
-- Numere as pastas de animação com dois dígitos a partir de `01`.
-- Inclua o nome do item na folha, como em `nitro_fogo_ignicao_spritesheet.png`.
+- Use três dígitos para variantes de cenário e preserve o índice original, como em `placa_curva_esquerda_000.png`.
+- Numere as folhas de animação com dois dígitos a partir de `01`.
+- Inclua o nome do item na folha, como em `nitro_04_fogo_ignicao_spritesheet.png`.
 
 ## Atualização dos caminhos
 
