@@ -11,14 +11,17 @@ Use a pasta [sprites](sprites/) para importar os recursos do jogo.
 | [Chupeta com mel](sprites/itens/chupeta_com_mel/) | Item, abertura da caixa e slot |
 | [Guanxim](sprites/itens/guanxim/) | Sete folhas de animação |
 | [Nitro](sprites/itens/nitro/) | Seis folhas de animação |
+| [Óleo](sprites/itens/oleo/) | Cinco folhas de animação |
 
 A pasta [arquivo/itens](arquivo/itens/) preserva as cinco cópias da antiga pasta `sprites/items`. Para evitar importações duplicadas, use os arquivos de `sprites/itens`.
 
 ## Como usar as animações
 
-Guanxim e Nitro têm uma imagem completa na raiz de cada item. Ao lado dela, as folhas horizontais seguem a ordem original das animações. O número vem depois do nome do item. Leia os quadros de 32 × 32 px da esquerda para a direita.
+Guanxim, Nitro e Óleo têm uma imagem completa na raiz de cada item. Ao lado dela, as folhas horizontais seguem a ordem original das animações. O número vem depois do nome do item. Leia os quadros de 32 × 32 px da esquerda para a direita.
 
 Por exemplo, [a ignição do nitro](sprites/itens/nitro/nitro_04_fogo_ignicao_spritesheet.png) tem dez quadros. Para repetir o fogo depois da ignição, use [fogo em loop](sprites/itens/nitro/nitro_05_fogo_loop_spritesheet.png).
+
+Para o Óleo, reproduza [o espalhamento](sprites/itens/oleo/oleo_04_espalhando_spritesheet.png) uma vez e repita [o ciclo da poça](sprites/itens/oleo/oleo_05_poca_loop_spritesheet.png) enquanto ela estiver na pista. Cada etapa tem 12 quadros.
 
 ## Convenções
 
