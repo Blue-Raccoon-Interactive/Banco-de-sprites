@@ -9,7 +9,8 @@ Use a pasta [sprites](sprites/) para importar os recursos do jogo.
 | [Interface](sprites/interface/) | Fundo do menu inicial, menu de escolha e slider |
 | [Itens comuns](sprites/itens/comuns/) | Caixa de itens e slot vazio |
 | [Chupeta com mel](sprites/itens/chupeta_com_mel/) | Item, abertura da caixa e slot |
-| [Guanxim](sprites/itens/guanxim/) | Sete folhas de animação |
+| [Guanxim 32 × 32](sprites/itens/guanxim/) | Sete folhas de animação |
+| [Guanxim 96 × 96](sprites/itens/guanxim/96x96/) | Salto, ciclo preso na tela e queda |
 | [Nitro](sprites/itens/nitro/) | Seis folhas de animação |
 | [Óleo](sprites/itens/oleo/) | Cinco folhas de animação |
 
@@ -17,11 +18,21 @@ A pasta [arquivo/itens](arquivo/itens/) preserva as cinco cópias da antiga past
 
 ## Como usar as animações
 
-Guanxim, Nitro e Óleo têm uma imagem completa na raiz de cada item. Ao lado dela, as folhas horizontais seguem a ordem original das animações. O número vem depois do nome do item. Leia os quadros de 32 × 32 px da esquerda para a direita.
+Guanxim de 32 × 32 px, Nitro e Óleo têm uma imagem completa na raiz de cada item. Ao lado dela, as folhas horizontais seguem a ordem original das animações. O número vem depois do nome do item. Leia os quadros de 32 × 32 px da esquerda para a direita.
 
 Por exemplo, [a ignição do nitro](sprites/itens/nitro/nitro_04_fogo_ignicao_spritesheet.png) tem dez quadros. Para repetir o fogo depois da ignição, use [fogo em loop](sprites/itens/nitro/nitro_05_fogo_loop_spritesheet.png).
 
 Para o Óleo, reproduza [o espalhamento](sprites/itens/oleo/oleo_04_espalhando_spritesheet.png) uma vez e repita [o ciclo da poça](sprites/itens/oleo/oleo_05_poca_loop_spritesheet.png) enquanto ela estiver na pista. Cada etapa tem 12 quadros.
+
+### Guanxim de 96 × 96 px
+
+A [folha completa](sprites/itens/guanxim/96x96/guanxim_96x96_completo.png) tem 10 colunas e 5 linhas. Leia os quadros da esquerda para a direita e de cima para baixo.
+
+| Animação | Quadros | Linhas na folha completa |
+| --- | ---: | --- |
+| [Salto na tela](sprites/itens/guanxim/96x96/guanxim_96x96_01_salto_na_tela_spritesheet.png) | 10 | 1 |
+| [Preso na tela em loop](sprites/itens/guanxim/96x96/guanxim_96x96_02_preso_na_tela_loop_spritesheet.png) | 20 | 2 e 3 |
+| [Escorrega e cai](sprites/itens/guanxim/96x96/guanxim_96x96_03_escorrega_e_cai_spritesheet.png) | 20 | 4 e 5 |
 
 ## Convenções
 
