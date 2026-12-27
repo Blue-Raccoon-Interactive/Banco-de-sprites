@@ -9,6 +9,7 @@ Use a pasta [sprites](sprites/) para importar os recursos do jogo.
 | [Interface](sprites/interface/) | Fundo do menu inicial, menu de escolha e slider |
 | [Itens comuns](sprites/itens/comuns/) | Caixa de itens e slot vazio |
 | [Chupeta com mel](sprites/itens/chupeta_com_mel/) | Item, abertura da caixa e slot |
+| [Escudo](sprites/itens/escudo/) | Seis folhas de animação do item e da barreira |
 | [Guanxim 32 × 32](sprites/itens/guanxim/) | Sete folhas de animação |
 | [Guanxim 96 × 96](sprites/itens/guanxim/96x96/) | Salto, ciclo preso na tela e queda |
 | [Nitro](sprites/itens/nitro/) | Seis folhas de animação |
@@ -18,7 +19,9 @@ A pasta [arquivo/itens](arquivo/itens/) preserva as cinco cópias da antiga past
 
 ## Como usar as animações
 
-Guanxim de 32 × 32 px, Nitro e Óleo têm uma imagem completa na raiz de cada item. Ao lado dela, as folhas horizontais seguem a ordem original das animações. O número vem depois do nome do item. Leia os quadros de 32 × 32 px da esquerda para a direita.
+Escudo, Guanxim de 32 × 32 px, Nitro e Óleo têm uma imagem completa na raiz de cada item. Ao lado dela, as folhas horizontais seguem a ordem original das animações. O número vem depois do nome do item. Leia os quadros de 32 × 32 px da esquerda para a direita.
+
+Para o Escudo, reproduza a [ativação](sprites/itens/escudo/escudo_04_barreira_ativar_spritesheet.png) uma vez, repita o [ciclo da barreira](sprites/itens/escudo/escudo_05_barreira_loop_spritesheet.png) enquanto a proteção estiver ativa e encerre com o [fim da barreira](sprites/itens/escudo/escudo_06_barreira_fim_spritesheet.png). As três etapas têm 6, 12 e 6 quadros, respectivamente.
 
 Por exemplo, [a ignição do nitro](sprites/itens/nitro/nitro_04_fogo_ignicao_spritesheet.png) tem dez quadros. Para repetir o fogo depois da ignição, use [fogo em loop](sprites/itens/nitro/nitro_05_fogo_loop_spritesheet.png).
 
