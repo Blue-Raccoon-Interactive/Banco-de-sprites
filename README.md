@@ -6,7 +6,7 @@ Os recursos do jogo ficam em [sprites](sprites/) e o kit de interface em [telas/
 | --- | --- |
 | [Cenário](sprites/cenario/) | Arquibancada, árvores, grama, placas e proteções |
 | [Karts](sprites/karts/) | Seis estados de movimento e direção |
-| [Kit de interface](telas/interface/) | Botões, ícones, painéis, medalhas, fontes do Aseprite e referências |
+| [Kit de interface](telas/interface/) | Botões, ícones, painéis, medalhas, [pódio LAN](telas/interface/referencias/lan/podio/) e fontes do Aseprite |
 | [Menus e slider](sprites/interface/) | Fundo do menu inicial, menu de escolha e slider |
 | [Itens comuns](sprites/itens/comuns/) | Caixa de itens e slot vazio |
 | [Chupeta com mel](sprites/itens/chupeta_com_mel/) | Item, abertura da caixa e slot |
