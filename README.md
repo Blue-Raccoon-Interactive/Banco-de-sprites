@@ -13,6 +13,7 @@ Os recursos do jogo ficam em [sprites](sprites/) e o kit de interface em [telas/
 | [Escudo](sprites/itens/escudo/) | Seis folhas de animação do item e da barreira |
 | [Guanxim 32 × 32](sprites/itens/guanxim/) | Sete folhas de animação |
 | [Guanxim 96 × 96](sprites/itens/guanxim/96x96/) | Salto, ciclo preso na tela e queda |
+| [Míssil](sprites/itens/missil/) | Seis folhas de animação do item, lançamento, voo e explosão |
 | [Nitro](sprites/itens/nitro/) | Seis folhas de animação |
 | [Óleo](sprites/itens/oleo/) | Cinco folhas de animação |
 
@@ -20,9 +21,11 @@ A pasta [arquivo/itens](arquivo/itens/) preserva as cinco cópias da antiga past
 
 ## Como usar as animações
 
-Escudo, Guanxim de 32 × 32 px, Nitro e Óleo têm uma imagem completa na raiz de cada item. Ao lado dela, as folhas horizontais seguem a ordem original das animações. O número vem depois do nome do item. Leia os quadros de 32 × 32 px da esquerda para a direita.
+Escudo, Guanxim de 32 × 32 px, Míssil, Nitro e Óleo têm uma imagem completa na raiz de cada item. Ao lado dela, as folhas horizontais seguem a ordem original das animações. O número vem depois do nome do item. Leia os quadros de 32 × 32 px da esquerda para a direita.
 
 Para o Escudo, reproduza a [ativação](sprites/itens/escudo/escudo_04_barreira_ativar_spritesheet.png) uma vez, repita o [ciclo da barreira](sprites/itens/escudo/escudo_05_barreira_loop_spritesheet.png) enquanto a proteção estiver ativa e encerre com o [fim da barreira](sprites/itens/escudo/escudo_06_barreira_fim_spritesheet.png). As três etapas têm 6, 12 e 6 quadros, respectivamente.
+
+Para o Míssil, reproduza os 6 quadros do [lançamento](sprites/itens/missil/missil_04_lancamento_spritesheet.png), repita os 8 quadros de [voo](sprites/itens/missil/missil_05_voo_loop_spritesheet.png) e, no impacto, exiba os 10 quadros da [explosão](sprites/itens/missil/missil_06_explosao_spritesheet.png).
 
 Por exemplo, [a ignição do nitro](sprites/itens/nitro/nitro_04_fogo_ignicao_spritesheet.png) tem dez quadros. Para repetir o fogo depois da ignição, use [fogo em loop](sprites/itens/nitro/nitro_05_fogo_loop_spritesheet.png).
 
