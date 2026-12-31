@@ -5,6 +5,7 @@ Os recursos do jogo ficam em [sprites](sprites/) e o kit de interface em [telas/
 | Categoria | Conteúdo |
 | --- | --- |
 | [Cenário](sprites/cenario/) | Arquibancada, árvores, grama, placas e proteções |
+| [Cidade Noturna](sprites/cenario/cidade_noturna/) | Sinalização, iluminação, painéis de neon e fachadas da pista |
 | [Karts](sprites/karts/) | Seis estados de movimento e direção |
 | [Kit de interface](telas/interface/) | Botões, ícones, painéis, medalhas, [pódio LAN](telas/interface/referencias/lan/podio/) e fontes do Aseprite |
 | [Menus e slider](sprites/interface/) | Fundo do menu inicial, menu de escolha e slider |
